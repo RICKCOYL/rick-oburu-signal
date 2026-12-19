@@ -1,0 +1,12 @@
+{
+  "name": "rick-oburu-signal",
+  "private": true,
+  "scripts": {
+    "test": "node test.cjs",
+    "interactions": "node intro.cjs && node monogram.cjs && node theme.cjs && node buttons.cjs && node motion.cjs && node print.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1",
+    "axe-core": "4.14.1"
+  }
+}

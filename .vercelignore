@@ -1,0 +1,6 @@
+node_modules
+*.cjs
+README.md
+AGENTS.md
+package*.json
+preview.png
